@@ -1,49 +1,53 @@
-<a href="https://kyoya.is-a.dev/">
-  <h1 align="center">
-    <img src="https://us-east-1.tixte.net/uploads/kyoya.discowd.com/Ai.png" alt="Ai Hoshino" width="350" />
-  </h1>
-</a>
-
-<h1 align="center">やあ、よろしく！🌸</h1>
-
 <p align="center">
-  Frontend developer & open-source contributor.<br>
-  Personal projects, Turkish localizations, and websites nobody asked for (including this one)
+  <a href="https://www.kyokai.me/">www.kyokai.me/</a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kyoyacchi&theme=tokyonight" width="48%"/>
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=kyoyacchi&theme=tokyonight&border_radius=7&card_height=290" width="48%"/>
+  Frontend developer focused on web development.<br>
+  Building personal projects and contributing to Turkish localizations.
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Aller&pause=1000&color=1BC734FF&random=true&center=true&width=435&lines=Just+Monika.;Just+Monika.+OK." alt="Typing SVG" /></a>
+  <img src="https://count.getloli.com/@kyoyacchi?theme=rule34" alt="visitor counter" />
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kyoyacchi&theme=tokyonight" width="48%" alt="GitHub stats"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=kyoyacchi&theme=tokyonight&border_radius=7&card_height=290" width="48%" alt="GitHub streak stats"/>
+</p>
 
-
-
----
+<hr>
 
 <h3 align="center">Tech Stack</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-black?style=flat-square&logo=javascript&logoColor=yellow"/>
-  <img src="https://img.shields.io/badge/Node.js-black?style=flat-square&logo=node.js&logoColor=green"/>
-  <img src="https://img.shields.io/badge/Express-black?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-black?style=flat-square&logo=html5&logoColor=orange"/>
-  <img src="https://img.shields.io/badge/CSS3-black?style=flat-square&logo=css3&logoColor=blue"/>
-  <img src="https://img.shields.io/badge/Vercel-black?style=flat-square&logo=vercel"/>
-  <img src="https://img.shields.io/badge/MongoDB-black?style=flat-square&logo=mongodb&logoColor=green"/>
+  <img src="https://img.shields.io/badge/JavaScript-black?style=flat-square&logo=javascript&logoColor=yellow" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-black?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-black?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/TanStack-black?style=flat-square&logo=react&logoColor=FF4154" alt="TanStack"/>
+  <img src="https://img.shields.io/badge/Node.js-black?style=flat-square&logo=node.js&logoColor=green" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-black?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/HTML5-black?style=flat-square&logo=html5&logoColor=orange" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-black?style=flat-square&logo=css3&logoColor=blue" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Vercel-black?style=flat-square&logo=vercel" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/MongoDB-black?style=flat-square&logo=mongodb&logoColor=green" alt="MongoDB"/>
 </p>
 
----
+<hr>
 
-<h3 align="center">Localization & Open Source</h3>
+<h3 align="center">Projects</h3>
 <p align="center">
-  Turkish translator & contributor for open-source Android apps.<br><br>
+  <a href="https://monika.kyokai.me/"><b>Monika</b></a> &nbsp;&bull;&nbsp;
+  <a href="https://sakura.kyokai.me/"><b>Sakura</b></a>
+</p>
+
+<hr>
+
+<h3 align="center">Turkish Localization</h3>
+<p align="center">
+  Contributing Turkish translations to open-source Android apps.<br><br>
   <a href="https://github.com/Notsfsssf/pixez-flutter"><b>PixEz</b></a> &nbsp;&bull;&nbsp;
   <a href="https://github.com/dead8309/Kizzy/"><b>Kizzy RPC</b></a> &nbsp;&bull;&nbsp;
   <a href="https://github.com/NO-ob/LoliSnatcher_Droid"><b>LoliSnatcher</b></a> &nbsp;&bull;&nbsp;
-  <a href="https://github.com/parallelcc/MiCTS"><b>MiCTS</b></a>
-  
+  <a href="https://github.com/parallelcc/MiCTS"><b>MiCTS</b></a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/AbdurazaaqMohammed/MP-Manager"><b>MP-Manager</b></a>
 </p>
