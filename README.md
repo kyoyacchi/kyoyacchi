@@ -35,10 +35,17 @@
 <hr>
 
 <h3 align="center">Projects</h3>
+
 <p align="center">
-  <a href="https://monika.kyokai.me/"><b>Monika</b></a> &nbsp;&bull;&nbsp;
-  <a href="https://sakura.kyokai.me/"><b>Sakura</b></a>
+  <a href="https://monika.kyokai.me/">
+    <img src="https://img.shields.io/badge/Monika-monika.kyokai.me-1a1b27?style=flat-square&logo=vercel&logoColor=7aa2f7" alt="Monika"/>
+  </a>
+  &nbsp;
+  <a href="https://sakura.kyokai.me/">
+    <img src="https://img.shields.io/badge/Sakura-sakura.kyokai.me-1a1b27?style=flat-square&logo=vercel&logoColor=bb9af7" alt="Sakura"/>
+  </a>
 </p>
+
 
 <hr>
 
